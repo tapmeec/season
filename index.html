@@ -144,7 +144,7 @@
         Iconic Bags for every season
       </p>
       <span class="mt-1.5 inline-block px-3 py-0.5 rounded-full text-[10.5px] font-semibold tracking-wide bg-[#EFE2C6] text-[#580C0F] border border-[#721114]/15">
-        L – S: 11:00 AM – 7:00 PM
+        L – V: 10:00 AM – 6:00 PM · Sáb: 10:00 AM – 2:00 PM
       </span>
     </div>
 
@@ -180,103 +180,4 @@
       </a>
 
       <!-- 3. WhatsApp -->
-      <a href="https://wa.me/593989597282" target="_blank" rel="noopener noreferrer" class="btn-season btn-secondary">
-        <div class="flex items-center gap-3">
-          <div class="icon-badge bg-[#F6E8B1] text-[#721114]">
-            <i class="fa-brands fa-whatsapp text-base"></i>
-          </div>
-          <div>
-            <div class="text-[13.5px] font-semibold leading-tight">WhatsApp</div>
-            <div class="text-[11px] text-[#580C0F]/75 mt-0.5">Asesoría personalizada y pedidos</div>
-          </div>
-        </div>
-        <i class="fa-solid fa-chevron-right text-xs text-[#721114]/60"></i>
-      </a>
-
-      <!-- 4. Instagram -->
-      <a href="https://www.instagram.com/shopseason.ec/" target="_blank" rel="noopener noreferrer" class="btn-season btn-secondary">
-        <div class="flex items-center gap-3">
-          <div class="icon-badge bg-[#F6E8B1] text-[#721114]">
-            <i class="fa-brands fa-instagram text-base"></i>
-          </div>
-          <div>
-            <div class="text-[13.5px] font-semibold leading-tight">Instagram</div>
-            <div class="text-[11px] text-[#580C0F]/75 mt-0.5">@shopseason.ec</div>
-          </div>
-        </div>
-        <i class="fa-solid fa-chevron-right text-xs text-[#721114]/60"></i>
-      </a>
-
-      <!-- 5. Ubicación -->
-      <a href="https://maps.app.goo.gl/XzLmaVTZcfJctpuo6" target="_blank" rel="noopener noreferrer" class="btn-season btn-secondary">
-        <div class="flex items-center gap-3">
-          <div class="icon-badge bg-[#F6E8B1] text-[#721114]">
-            <i class="fa-solid fa-location-dot"></i>
-          </div>
-          <div>
-            <div class="text-[13.5px] font-semibold leading-tight">Ubicación</div>
-            <div class="text-[11px] text-[#580C0F]/75 mt-0.5">Cumbayá · Coelho Plaza</div>
-          </div>
-        </div>
-        <i class="fa-solid fa-chevron-right text-xs text-[#721114]/60"></i>
-      </a>
-
-    </div>
-
-    <!-- Footer Tap Me -->
-    <footer class="mt-3.5 flex flex-col items-center">
-      <button onclick="descargarVCardTapMe()" title="Guardar contacto Tap Me" class="opacity-90 hover:opacity-100 transition-opacity cursor-pointer bg-transparent border-0 p-1">
-        <img src="logotapme.png" alt="Tap Me" class="w-36 h-auto object-contain" />
-      </button>
-    </footer>
-
-  </main>
-
-  <script>
-    function descargarVCardSeason() {
-      const vcard = [
-        "BEGIN:VCARD",
-        "VERSION:3.0",
-        "N:Season;Shop;;;",
-        "FN:SEASON | Iconic Bags",
-        "ORG:SEASON",
-        "TEL;TYPE=CELL,VOICE:+593989597282",
-        "URL:https://www.instagram.com/shopseason.ec/",
-        "NOTE:Iconic Bags for every season - Cumbayá (Coelho Plaza)",
-        "END:VCARD"
-      ].join("\n");
-
-      descargarArchivo(vcard, "SEASON_Ecuador.vcf");
-    }
-
-    function descargarVCardTapMe() {
-      const vcard = [
-        "BEGIN:VCARD",
-        "VERSION:3.0",
-        "N:Barreiro;Juliana;;;",
-        "FN:Juliana Barreiro TAPME tarjetas nfc",
-        "ORG:TAPME",
-        "TITLE:TAPME tarjetas digitales NFC",
-        "TEL;TYPE=CELL,VOICE:+593988725270",
-        "URL:https://www.instagram.com/tapme.ec/",
-        "NOTE:Tarjeta digital inteligente NFC: toca con tu celular y guarda mis datos o abre mis redes al instante.",
-        "END:VCARD"
-      ].join("\n");
-
-      descargarArchivo(vcard, "TapMe_Juliana_Barreiro.vcf");
-    }
-
-    function descargarArchivo(contenido, nombreArchivo) {
-      const blob = new Blob([contenido], { type: "text/vcard;charset=utf-8" });
-      const url = URL.createObjectURL(blob);
-      const a = document.createElement("a");
-      a.href = url;
-      a.download = nombreArchivo;
-      document.body.appendChild(a);
-      a.click();
-      document.body.removeChild(a);
-      URL.revokeObjectURL(url);
-    }
-  </script>
-</body>
-</html>
+      <a href="https://wa.me/593989597282" target="_blank" rel="noopener
